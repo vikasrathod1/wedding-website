@@ -51,7 +51,7 @@ export const config = {
 
   ],
   events: [
-    { mr: "हळद", name: "Haldi ceremony", when: "11 February, 06:15 PM", where: "बंजारा कॉलनी, अंबड रोड, जालना" },
+    { mr: "हळद समारंभ", name: "Haldi ceremony", when: "11 February, 06:15 PM", where: "बंजारा कॉलनी, अंबड रोड, जालना" },
     // { mr: "मेहंदी", name: "Mehendi ceremony", when: "10 February, 5:00 PM", where: "Deshmukh Residence, College Road" },
     { mr: "विवाह सोहळा", name: "Wedding ceremony", when: "12 February, 06:35 PM", where: "गोल्डी लॉन्स, अंबड रोड, भारत पेट्रोल पंपाच्या मागे जालना" },
     // { mr: "स्वागत समारंभ", name: "Reception", when: "12 February, 7:00 PM", where: "Shubham Lawns, Gangapur Road" },

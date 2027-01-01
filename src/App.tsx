@@ -131,15 +131,15 @@ function App() {
         </div>
       </section>
       {guest && <p className="px-6 pt-14 text-center font-mr text-2xl leading-loose text-maroon">प्रिय {guest},<br />आमच्या आनंदसोहळ्यात आपले मनःपूर्वक स्वागत!</p>}
-      <Section id="family" mr="निमंत्रक" title="With our families">
+      <Section id="family" mr="निमंत्रक" title="राठोड आणि जाधव परिवार">
         <p className="font-mr text-lg leading-loose">आमच्या येथे श्री सेवालाल महाराज कृपेने शुभविवाह आयोजित केला आहे.</p>
         {c.family.map((f, i) => (<div key={f.side} className="tilt mx-auto mt-6 max-w-md rounded-2xl border-2 border-double border-gold p-5 font-mr">
           <p className="text-sm text-maroon">{f.side}</p><p className="text-4xl text-maroon">{i ? c.groomMr : c.brideMr}</p><p className="mt-2 text-lg">{f.parents}</p><p>{f.of}</p></div>))}
         {/* <p className="mt-6 font-mr text-maroon">आशीर्वाद</p><p className="font-mr">{c.elders}</p> */}
       </Section>
       <Section id="savedate" mr="तारीख ओळखा" title="Scratch to reveal"><Scratch /></Section>
-      <Section id="couple" mr="वधू आणि वर" title="The couple">
-        <div className="grid grid-cols-2 gap-4">{([[c.photos.bride, "वधू", c.brideMr, c.bride], [c.photos.groom, "वर", c.groomMr, c.groom]] as const).map(([p, role, mr, en]) => (
+      <Section id="couple" mr="चि. सौ. का. आणि चि." title="The couple">
+        <div className="grid grid-cols-2 gap-4">{([[c.photos.bride, "चि. सौ. का.", c.brideMr, c.bride], [c.photos.groom, "चि.", c.groomMr, c.groom]] as const).map(([p, role, mr, en]) => (
           <figure key={en} className="tilt"><div className="ring-gold"><Photo p={p} className="h-64 w-full rounded-t-full sm:h-96" /></div><figcaption className="mt-3"><p className="text-sm text-maroon">{role}</p><p className="font-mr text-3xl text-maroon">{mr}</p><p className="font-serif text-xl">{en}</p></figcaption></figure>))}</div>
       </Section>
       <Section id="story" mr="आमची गोष्ट" title="Our story">
@@ -158,9 +158,12 @@ function App() {
   <div className="event-grid mx-auto grid max-w-5xl gap-7 md:grid-cols-2">
     {c.events.map((e, i) => {
       const isHaldi = e.name.toLowerCase().includes("haldi");
+      // const image = isHaldi
+      //   ? c.photos.bride.src
+      //   : c.photos.groomPooja.src;
       const image = isHaldi
-        ? c.photos.bride.src
-        : c.photos.groomPooja.src;
+  ? "https://sagarmonika.com/images/haldi_1.png"
+  : "https://www.weddingstoryinvites.com/themes/hindu/mandap-flux-desktop.jpg";
 
       const destination = encodeURIComponent(
         `${e.where}, Jalna, Maharashtra, India`
