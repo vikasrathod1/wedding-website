@@ -138,7 +138,7 @@ function App() {
         {/* <p className="mt-6 font-mr text-maroon">आशीर्वाद</p><p className="font-mr">{c.elders}</p> */}
       </Section>
       <Section id="savedate" mr="तारीख ओळखा" title="Scratch to reveal"><Scratch /></Section>
-      <Section id="couple" mr="चि. सौ. का. आणि चि." title="The couple">
+      <Section id="couple" mr="मनीषा. & स्वप्नील." title="The couple">
         <div className="grid grid-cols-2 gap-4">{([[c.photos.bride, "चि. सौ. का.", c.brideMr, c.bride], [c.photos.groom, "चि.", c.groomMr, c.groom]] as const).map(([p, role, mr, en]) => (
           <figure key={en} className="tilt"><div className="ring-gold"><Photo p={p} className="h-64 w-full rounded-t-full sm:h-96" /></div><figcaption className="mt-3"><p className="text-sm text-maroon">{role}</p><p className="font-mr text-3xl text-maroon">{mr}</p><p className="font-serif text-xl">{en}</p></figcaption></figure>))}</div>
       </Section>
