@@ -1,0 +1,1 @@
+module.exports={content:["./src/**/*.{ts,tsx}"],theme:{extend:{colors:{maroon:"#800020",gold:"#C6A15B",ivory:"#FFF9EF",brown:"#38251D"},fontFamily:{serif:['"Cormorant Garamond"','serif'],sans:['Mukta','sans-serif'],mr:['"Tiro Devanagari Marathi"','serif']}}}}
