@@ -13,7 +13,7 @@ export const config = {
   venue: { name: "गोल्डी लॉन्स जालना", address: "अंबड रोड, भारत पेट्रोल पंपाच्या मागे जालना - 431203" },
   contacts: ["8698181142", "9922377528"],
   whatsapp: "918698181142",
-  music: "/WeddigMusic.mp3",
+  music: "/newAudio.mp3",
   photos: {
     ganesh: {
   src: "/bappa.jpg",
